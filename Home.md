@@ -12,4 +12,4 @@ You can find anything private, like the zoom link for class, recordings of class
 # Online textbook
 
   * [Course textbook](https://cu-esiil-edu.github.io/esiil-learning-portal/foundations/pages/00-course-overviews/foundations/00-home.html)
-  * [Other resources from Earthlab](www.earthdatascience.org)
+  * [Other resources from Earthlab](https://www.earthdatascience.org/)
