@@ -19,7 +19,7 @@ You can save work to GitHub by 1) committing and 2) pushing/syncing your work to
 
 ## From a RUNNING GitHub Codespace 
 
-Video coming soon!
+[Demo video](https://cuboulder.zoom.us/rec/share/JFUd8_tRCh9D7pPPIag5cPBrGvtkoqqTPkIkoPqQcSRN1LfxojbX_7OQjAXoSrVn.ro5UqnFI_Q3w7tUF)
 
 1. Navigate to the Source Control tab on the left
 
@@ -34,12 +34,7 @@ NOTE: If you have changes pushed to your remote repository (this is what you see
 
 ## From a STOPPED GitHub Codespace
 
-Video coming soon!
-
-1. Go to the main page of your repository, and click on the green or blue `Code` dropdown menu.
-2. Select the Codespaces tab. You should be able to see from this point whether or not you have changes that have not been committed or synced in your Codespace.
-3. Click the `...` menu to the right of your Codespace, and select `Save changes to a branch`
-4. Once the process is complete, which can take a few minutes, you can go ahead and merge the new branch with a pull request. GitHub will usually show you a banner with a direct link to create a pull request on the home page of your repository.
+Open up your Codespace again and commit/sync using the instructions above. Your work should still be there as long as the Codespace has not been deleted!
 
 ## From your computer using GitHub Desktop
 
